@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>My Simple Blog</title>
+    <style>
+        body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    background-color: #f4f4f4;
+}
+
+header {
+    background-color: #333;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+main {
+    padding: 20px;
+}
+
+.post {
+    background-color: white;
+    padding: 15px;
+    margin-bottom: 20px;
+    border-radius: 5px;
+}
+
+.date {
+    font-size: 12px;
+    color: gray;
+}
+
+button {
+    padding: 5px 10px;
+    cursor: pointer;
+}
+
+footer {
+    text-align: center;
+    background-color: #333;
+    color: white;
+    padding: 10px;
+}
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>My Blog</h1>
+    <p>Learning Web Development One Step at a Time</p>
+</header>
+
+<div class="container">
+
+<main>
+
+<article class="post">
+    <h2>Introduction to Web Development</h2>
+    <p class="date">January 2026</p>
+    <p>
+        Web development is the process of creating websites and web applications.
+        It involves designing how a website looks and functions on the internet.
+        Beginners usually start with HTML, CSS, and JavaScript.
+    </p>
+    <p>
+        Learning web development opens many opportunities. From personal blogs
+        to business websites, web technologies are used everywhere today.
+        Consistent practice is the key to mastering these skills.
+    </p>
+    <button class="like-btn">Like 👍</button>
+    <p class="likes">Likes: 0</p>
+</article>
+
+<article class="post">
+    <h2>Understanding HTML Structure</h2>
+    <p class="date">January 2026</p>
+    <p>
+        HTML stands for HyperText Markup Language. It is used to structure
+        content on the web using elements like headings, paragraphs, images,
+        and links.
+    </p>
+    <p>
+        Every HTML document follows a basic structure consisting of the
+        doctype declaration, head section, and body section. Understanding
+        this structure helps in writing clean and organized code.
+    </p>
+    <p>
+        Proper HTML structure improves accessibility and search engine optimization.
+        It ensures that your website is readable by both humans and machines.
+    </p>
+    <button class="like-btn">Like 👍</button>
+    <p class="likes">Likes: 0</p>
+</article>
+
+<article class="post">
+    <h2>Designing Pages with CSS</h2>
+    <p class="date">January 2026</p>
+    <p>
+        CSS stands for Cascading Style Sheets. It controls the visual appearance
+        of web pages including colors, fonts, spacing, and layout.
+    </p>
+    <p>
+        With CSS, you can separate content from design, making websites easier
+        to maintain. Even simple styling can significantly improve user experience.
+    </p>
+    <p>
+        Learning basic CSS properties such as margin, padding, and display
+        allows you to build clean and professional-looking pages.
+    </p>
+    <button class="like-btn">Like 👍</button>
+    <p class="likes">Likes: 0</p>
+</artic>
+
+</main>
+
+<aside class="sidebar">
+    <h3>About This Blog</h3>
+    <p>
+        This blog is created as a simple project using HTML, CSS, and
+        vanilla JavaScript. It is designed for beginners learning web development.
+    </p>
+
+    <h3>Topics</h3>
+    <ul>
+        <li>Web Development</li>
+        <li>HTML Basics</li>
+        <li>CSS Styling</li>
+        <li>JavaScript</li>
+        <li>Programming Practice</li>
+    </ul>
+</aside>
+
+</div>
+
+<footer>
+    <p>© 2026 My Blog | Beginner Web Project | Clayman Abeiku</p>
+</footer>
+
+<script>
+    const likeButtons = document.querySelectorAll(".like-btn");
+
+likeButtons.forEach(function (button) {
+    let count = 0;
+    const likesText = button.nextElementSibling;
+
+    button.addEventListener("click", function () {
+        count++;
+        likesText.textContent = "Likes: " + count;
+    });
+});
+</script>
+</body>
+</html>
